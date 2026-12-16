@@ -1884,7 +1884,7 @@ That's nowhere close to $2^{1023}$. Pollard rho's $2^{512}$ is also far out of r
 
 #### The Real Threat: Better Algorithms
 
-The best known classical factoring method, the **General Number Field Sieve (GNFS)**, is much faster than brute force. Its running time grows *subexponentially*, roughly like $e^{c\,(\ln n)^{1/3} (\ln \ln n)^{2/3}}$. That's why key sizes are what they are. The public record for factoring an RSA-style challenge number is **RSA-250** (829 bits), factored in 2020 by an academic team using roughly 2,700 CPU core-years. Standards bodies translate GNFS cost into "bits of security," meaning the work of a brute-force search over that many bits:
+The best known classical factoring method, the **General Number Field Sieve (GNFS)**, is much faster than brute force. Its running time grows *subexponentially*, roughly like $e^{c\,(\ln n)^{1/3} (\ln \ln n)^{2/3}}$. That's why key sizes are what they are. The public record for factoring an RSA-style challenge number is **RSA-260** (862 bits), factored in September 2026 using GPU-accelerated GNFS (surpassing the 2020 record **RSA-250**, 829 bits, which took roughly 2,700 CPU core-years). Standards bodies translate GNFS cost into "bits of security," meaning the work of a brute-force search over that many bits:
 
 | RSA modulus | Rough security strength | Status |
 | :--- | :--- | :--- |
