@@ -2759,6 +2759,7 @@ Grouped by job. The section number tells you where the full story lives.
 ### B
 - **Base case:** The starting case an induction proof (or recursion) proves directly.
 - **Bellman–Ford:** Shortest-path algorithm that tolerates negative edge weights.
+- **Bézout's identity:** $\gcd(a, b) = ax + by$ for some integers $x, y$.
 - **BFS (Breadth-First Search):** Graph traversal in rings using a queue; finds fewest-hop paths.
 - **Bijection:** A function that is both injective and surjective; it has an inverse.
 - **Binary:** Base-2 notation using digits 0 and 1.
@@ -2768,7 +2769,6 @@ Grouped by job. The section number tells you where the full story lives.
 - **Birthday problem / bound:** Collisions among $N$ equally likely values become likely after about $\sqrt N$ draws.
 - **Bit / byte / nibble:** A binary digit; 8 bits; 4 bits (one hex digit).
 - **Boolean algebra:** Algebra of the values 0 and 1 with AND, OR and NOT.
-- **Bézout's identity:** $\gcd(a, b) = ax + by$ for some integers $x, y$.
 
 ### C
 - **Cardinality:** The number of elements in a set, $\lvert A \rvert$.
@@ -2909,9 +2909,9 @@ Grouped by job. The section number tells you where the full story lives.
 - **Pollard's rho:** Factoring method using birthday-style collisions.
 - **Power set:** The set of all subsets.
 - **Predicate:** A statement with variables, like $P(x)$.
-- **Prim's algorithm:** Grows a minimum spanning tree from one vertex using a heap.
-- **Prime Number Theorem:** $\pi(x) \approx x / \ln x$.
 - **Prime:** Integer $\ge 2$ divisible only by 1 and itself.
+- **Prime Number Theorem:** $\pi(x) \approx x / \ln x$.
+- **Prim's algorithm:** Grows a minimum spanning tree from one vertex using a heap.
 - **Priority queue / heap:** Structure that returns the smallest item quickly.
 - **Proof by cases:** Splitting a proof into exhaustive cases and proving each.
 - **Proposition:** A statement that is true or false.
