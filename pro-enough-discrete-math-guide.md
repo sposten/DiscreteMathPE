@@ -2661,7 +2661,7 @@ Grouped by job. The section number tells you where the full story lives.
 | Bit tricks | `x & (1 << k)`, `x & (x - 1)`, `x & ((1 << n) - 1)` | §12 |
 | Float equality | `math.isclose(a, b)` | §13 |
 | Exact decimals / fractions | `decimal.Decimal("0.10")`, `fractions.Fraction(1, 3)` | §13 |
-| Largest exact float integer | $2^{53}$ | §13 |
+| Largest consecutive exact float integer | $2^{53}$ | §13 |
 
 ### Number Theory
 
