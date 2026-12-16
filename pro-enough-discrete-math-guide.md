@@ -688,10 +688,10 @@ Hardware implements these operations as **logic gates**, tiny transistor circuit
 | :--- | :--- | :--- | :--- |
 | AND | both inputs 1 | `a & b` | `a & b` |
 | OR | at least one input 1 | `a \| b` | `a \| b` |
-| NOT | input is 0 | `1 - a` (or `a ^ 1`) | `!a` (C: logical) / `~a` (bitwise) |
+| NOT | input is 0 | `1 - a` (or `a ^ 1`) | `~a` (C) / `!a` (Rust; logical in C) |
 | XOR | inputs differ | `a ^ b` | `a ^ b` |
-| NAND | not both 1 | `1 - (a & b)` | `~(a & b)` |
-| NOR | both 0 | `1 - (a \| b)` | `~(a \| b)` |
+| NAND | not both 1 | `1 - (a & b)` | `~(a & b)` (C) / `!(a & b)` (Rust) |
+| NOR | both 0 | `1 - (a \| b)` | `~(a \| b)` (C) / `!(a \| b)` (Rust) |
 
 A remarkable fact: **NAND alone is universal**. You can build NOT ($\overline{x} = \text{NAND}(x, x)$), then AND (NAND followed by NOT), then OR (by De Morgan, $x + y = \text{NAND}(\overline{x}, \overline{y})$), and therefore every Boolean function from just NAND gates. Real chip libraries lean heavily on NAND and NOR for this reason, and the popular "Nand to Tetris" course builds a whole computer from that single gate.
 
