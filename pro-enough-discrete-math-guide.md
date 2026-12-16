@@ -1246,7 +1246,7 @@ The hardest skill in counting isn't the formulas; it's deciding **does order mat
 | **Repetition allowed** | $n^k$ (PINs, passwords) | $\binom{n+k-1}{k}$ (scoops of ice cream) |
 | **No repetition** | $P(n, k)$ (podium finishes) | $\binom{n}{k}$ (poker hands, committees) |
 
-The bottom-right-of-top-row formula, "multisets," comes from the **stars and bars** trick: $k$ scoops from $n$ flavors is $k$ stars and $n - 1$ dividing bars in a row, choose which positions are bars.
+The top-right formula, "multisets," comes from the **stars and bars** trick: $k$ scoops from $n$ flavors is $k$ stars and $n - 1$ dividing bars in a row; choose which $k$ positions are stars (or, equivalently, which $n - 1$ are bars).
 
 ```python
 import math
