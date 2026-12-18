@@ -2280,7 +2280,7 @@ def dijkstra(graph, source):
             continue                       # stale heap entry
         done.add(u)
         for v, w in graph[u].items():
-            if d + w < dist.get(v, float("inf")):
+            if v not in done and d + w < dist.get(v, float("inf")):
                 dist[v] = d + w
                 parent[v] = u
                 heapq.heappush(heap, (d + w, v))
